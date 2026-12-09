@@ -279,6 +279,7 @@ GitHub Agentic Workflows describe repository automation in Markdown and run a co
 - [Jules](https://jules.google) - Google asynchronous coding agent that works on GitHub repos and opens PRs.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open source software agent with a GitHub resolver for labeled issues.
 - [Patchwork](https://github.com/patched-codes/patchwork) - Patchflows that fix, review and document code and then open pull requests.
+- [ProPR](https://github.com/integry/propr) - Runs isolated parallel coding agents to turn labeled GitHub issues into reviewable pull requests.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent that takes a GitHub issue and tries to fix it with any model.
 
 ### Built on gh-aw
