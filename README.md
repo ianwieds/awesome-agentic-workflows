@@ -319,6 +319,7 @@ GitHub Agentic Workflows describe repository automation in Markdown and run a co
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub server giving agents tools for issues, PRs, code and Actions.
 - [MarkItDown Import](https://github.com/githubnext/agentics/blob/main/workflows/shared/markitdown.md) - Shared import that converts PDFs, Office files and HTML to Markdown.
 - [Microsoft Docs Import](https://github.com/githubnext/agentics/blob/main/workflows/shared/mcp/microsoft-docs.md) - Shared import that connects an agent to Microsoft Learn documentation.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Repo Mind Light Workflow](https://github.com/githubnext/repo-mind-light-aw) - Shared workflow that indexes a repo and starts the Repo Mind Light server.
 
 ### Safe Outputs and Shared Imports
